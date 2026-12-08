@@ -249,6 +249,33 @@ function toggleItem(containerId, itemId, prefix) {
   if (map[containerId]) map[containerId]();
 }
 
+// ─── Edit modal ───────────────────────────────────────────────────────────────
+function openEditModal() {
+  document.getElementById('edit-name').value = user.name;
+  document.getElementById('edit-baby').value = user.baby || '';
+  document.getElementById('edit-due').value = user.due;
+  document.getElementById('edit-modal').classList.add('active');
+}
+
+function closeEditModalDirect() {
+  document.getElementById('edit-modal').classList.remove('active');
+}
+
+function closeEditModal(e) {
+  if (e.target === document.getElementById('edit-modal')) closeEditModalDirect();
+}
+
+function saveEdit() {
+  const name = document.getElementById('edit-name').value.trim() || 'you';
+  const baby = document.getElementById('edit-baby').value.trim();
+  const due  = document.getElementById('edit-due').value;
+  if (!due) { alert('Please enter a due date.'); return; }
+  user = { name, baby, due };
+  localStorage.setItem('bpg-user', JSON.stringify(user));
+  closeEditModalDirect();
+  launchApp();
+}
+
 // ─── Navigation ───────────────────────────────────────────────────────────────
 function showTab(name) {
   document.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
