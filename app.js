@@ -41,15 +41,22 @@ function launchApp() {
   buildBabyMustHaves();
 }
 
+function parseLocalDate(dueStr) {
+  // Parse YYYY-MM-DD as local midnight (not UTC) to avoid timezone shift
+  const [y, m, d] = dueStr.split('-').map(Number);
+  return new Date(y, m - 1, d);
+}
+
 function daysUntilDue(dueStr) {
   const today = new Date();
-  const due = new Date(dueStr);
+  today.setHours(0, 0, 0, 0);
+  const due = parseLocalDate(dueStr);
   const diff = Math.round((due - today) / (1000 * 60 * 60 * 24));
   return diff > 0 ? diff : 0;
 }
 
 function dateAtWeek(dueStr, weeksFromDue) {
-  const due = new Date(dueStr);
+  const due = parseLocalDate(dueStr);
   due.setDate(due.getDate() + weeksFromDue * 7);
   return due;
 }
