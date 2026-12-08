@@ -68,6 +68,7 @@
         <button class="nav-btn" onclick="showTab('master')">Checklist</button>
         <button class="nav-btn" onclick="showTab('hospital-bag')">Hospital Bag</button>
         <button class="nav-btn" onclick="showTab('baby-must-haves')">Baby Must-Haves</button>
+        <button class="nav-btn" onclick="showTab('resources')">Resources</button>
         <button class="nav-btn" onclick="showTab('about')">About the Book</button>
       </nav>
     </header>
@@ -98,6 +99,100 @@
       <h2>Baby Must-Haves</h2>
       <p class="tab-desc">What you actually need before the baby arrives.</p>
       <div id="baby-must-haves-items" class="checklist"></div>
+    </div>
+
+    <!-- RESOURCES -->
+    <div id="tab-resources" class="tab">
+      <h2>Resources</h2>
+      <p class="tab-desc">Important numbers and websites for parents in Berlin.</p>
+
+      <div class="res-section-title">Emergency numbers</div>
+      <a href="tel:112" class="res-number-card emergency">
+        <div class="res-number">112</div>
+        <div class="res-info">
+          <div class="res-name">Emergency services</div>
+          <div class="res-desc">Ambulance, fire, life-threatening emergencies</div>
+        </div>
+        <div class="res-call">Call</div>
+      </a>
+      <a href="tel:110" class="res-number-card emergency">
+        <div class="res-number">110</div>
+        <div class="res-info">
+          <div class="res-name">Police</div>
+          <div class="res-desc">Non-life-threatening emergencies</div>
+        </div>
+        <div class="res-call">Call</div>
+      </a>
+      <a href="tel:116117" class="res-number-card">
+        <div class="res-number">116 117</div>
+        <div class="res-info">
+          <div class="res-name">Medical on-call service</div>
+          <div class="res-desc">Doctor outside surgery hours — not an emergency</div>
+        </div>
+        <div class="res-call">Call</div>
+      </a>
+
+      <div class="res-section-title">Pregnancy & birth</div>
+      <a href="https://www.hebammensuche-berlin.de" target="_blank" class="res-link-card">
+        <div class="res-link-info">
+          <div class="res-name">Hebammensuche Berlin</div>
+          <div class="res-desc">Find a midwife in Berlin</div>
+        </div>
+        <div class="res-arrow">→</div>
+      </a>
+      <a href="https://www.elterngeld-digital.de" target="_blank" class="res-link-card">
+        <div class="res-link-info">
+          <div class="res-name">Elterngeld Digital</div>
+          <div class="res-desc">Apply for Elterngeld online</div>
+        </div>
+        <div class="res-arrow">→</div>
+      </a>
+      <a href="https://www.kindergeld.org" target="_blank" class="res-link-card">
+        <div class="res-link-info">
+          <div class="res-name">Kindergeld</div>
+          <div class="res-desc">Child benefit — Familienkasse</div>
+        </div>
+        <div class="res-arrow">→</div>
+      </a>
+
+      <div class="res-section-title">Berlin family services</div>
+      <a href="https://www.berlin.de/familie/" target="_blank" class="res-link-card">
+        <div class="res-link-info">
+          <div class="res-name">Familienportal Berlin</div>
+          <div class="res-desc">Central portal for family services in Berlin</div>
+        </div>
+        <div class="res-arrow">→</div>
+      </a>
+      <a href="https://www.kita-navigator.org" target="_blank" class="res-link-card">
+        <div class="res-link-info">
+          <div class="res-name">Kita-Navigator</div>
+          <div class="res-desc">Search and register for Kita places in Berlin</div>
+        </div>
+        <div class="res-arrow">→</div>
+      </a>
+      <a href="https://www.berlin.de/standesamt/" target="_blank" class="res-link-card">
+        <div class="res-link-info">
+          <div class="res-name">Standesamt Berlin</div>
+          <div class="res-desc">Register your baby's birth</div>
+        </div>
+        <div class="res-arrow">→</div>
+      </a>
+
+      <div class="res-section-title">Health</div>
+      <a href="https://www.kinderaerzte-im-netz.de" target="_blank" class="res-link-card">
+        <div class="res-link-info">
+          <div class="res-name">Kinderärzte im Netz</div>
+          <div class="res-desc">Find a Kinderarzt (paediatrician)</div>
+        </div>
+        <div class="res-arrow">→</div>
+      </a>
+      <a href="https://www.charite.de" target="_blank" class="res-link-card">
+        <div class="res-link-info">
+          <div class="res-name">Charité Berlin</div>
+          <div class="res-desc">Major hospital with English-speaking staff</div>
+        </div>
+        <div class="res-arrow">→</div>
+      </a>
     </div>
 
     <!-- ABOUT THE BOOK -->
