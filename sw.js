@@ -1,4 +1,4 @@
-const CACHE = 'berlin-parent-guide-v2';
+const CACHE = 'berlin-parent-guide-v3';
 const ASSETS = [
   '/berlin-parent-guide/',
   '/berlin-parent-guide/index.html',
