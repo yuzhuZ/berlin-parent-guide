@@ -62,6 +62,7 @@
         <button class="nav-btn" onclick="showTab('master')">Checklist</button>
         <button class="nav-btn" onclick="showTab('hospital-bag')">Hospital Bag</button>
         <button class="nav-btn" onclick="showTab('baby-must-haves')">Baby Must-Haves</button>
+        <button class="nav-btn" onclick="showTab('about')">About the Book</button>
       </nav>
     </header>
 
@@ -91,6 +92,41 @@
       <h2>Baby Must-Haves</h2>
       <p class="tab-desc">What you actually need before the baby arrives.</p>
       <div id="baby-must-haves-items" class="checklist"></div>
+    </div>
+
+    <!-- ABOUT THE BOOK -->
+    <div id="tab-about" class="tab">
+      <div class="about-cover">
+        <div class="about-cover-inner">
+          <div class="about-cover-subtitle">A Survival Guide for</div>
+          <div class="about-cover-title">New Parents<br>in Berlin</div>
+          <div class="about-cover-author">by Yuzhu Zhang</div>
+        </div>
+      </div>
+
+      <p class="about-desc">A practical, entertaining guide for non-German-speaking parents navigating pregnancy, birth, and early parenthood in Berlin — written by an expat parent, for all foreign parents.</p>
+
+      <div class="about-section-title">What you'll find in the book</div>
+      <ul class="about-list">
+        <li>How to navigate the German healthcare system during pregnancy</li>
+        <li>Choosing a hospital — Krankenhaus vs. Geburtshaus</li>
+        <li>Elterngeld, Kindergeld, Mutterschutz — explained in plain English</li>
+        <li>Finding a Hebamme (and why you need to start immediately)</li>
+        <li>Surviving the first 3 months in Berlin</li>
+        <li>Building a community when you don't speak German</li>
+        <li>Raising a bilingual child</li>
+        <li>The Kita system — waitlists, types, and what to look for</li>
+      </ul>
+
+      <div class="about-section-title">About the author</div>
+      <p class="about-desc">Yuzhu is a Chinese expat living in Berlin and mother of a daughter. She went through the whole journey without speaking German — and wrote the guide she wished had existed.</p>
+
+      <div class="about-book-link" id="book-link-block" style="display:none;">
+        <div class="about-section-title">Get the book</div>
+        <a id="book-link" href="#" target="_blank" class="book-btn">Order now →</a>
+      </div>
+
+      <p class="about-coming-soon">📖 Book coming soon</p>
     </div>
 
   </div>
