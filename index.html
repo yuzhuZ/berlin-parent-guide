@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Berlin Parent Guide</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ONBOARDING -->
+  <div id="onboarding" class="screen active">
+    <div class="card congrats">
+      <div class="emoji">🎉</div>
+      <h1>Congratulations!</h1>
+      <p>You're going to be a parent in Berlin.<br>This guide is here to help you through every step.</p>
+      <button onclick="showStep(1)">Get started →</button>
+    </div>
+  </div>
+
+  <div id="step1" class="screen">
+    <div class="card">
+      <div class="step-indicator">1 of 3</div>
+      <h2>How should we call you?</h2>
+      <input type="text" id="input-name" placeholder="Your name" />
+      <button onclick="nextStep(1)">Next →</button>
+    </div>
+  </div>
+
+  <div id="step2" class="screen">
+    <div class="card">
+      <div class="step-indicator">2 of 3</div>
+      <h2>What will you call your baby?</h2>
+      <p class="hint">Optional — you can skip this</p>
+      <input type="text" id="input-baby" placeholder="Baby's name or nickname" />
+      <div class="button-row">
+        <button class="secondary" onclick="nextStep(2)">Skip</button>
+        <button onclick="nextStep(2)">Next →</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="step3" class="screen">
+    <div class="card">
+      <div class="step-indicator">3 of 3</div>
+      <h2>When is your due date?</h2>
+      <input type="date" id="input-due" />
+      <button onclick="finishOnboarding()">Let's go →</button>
+    </div>
+  </div>
+
+  <!-- MAIN APP -->
+  <div id="app" class="screen">
+
+    <header>
+      <div class="header-inner">
+        <h1>Berlin Parent Guide</h1>
+        <div id="greeting" class="greeting"></div>
+      </div>
+      <nav>
+        <button class="nav-btn active" onclick="showTab('timeline')">Timeline</button>
+        <button class="nav-btn" onclick="showTab('master')">Checklist</button>
+        <button class="nav-btn" onclick="showTab('hospital-bag')">Hospital Bag</button>
+        <button class="nav-btn" onclick="showTab('baby-must-haves')">Baby Must-Haves</button>
+      </nav>
+    </header>
+
+    <!-- TIMELINE -->
+    <div id="tab-timeline" class="tab active">
+      <h2>Your Timeline</h2>
+      <p class="tab-desc">Key milestones based on your due date — suggestions only.</p>
+      <div id="timeline-items" class="timeline"></div>
+    </div>
+
+    <!-- MASTER CHECKLIST -->
+    <div id="tab-master" class="tab">
+      <h2>Master Checklist</h2>
+      <p class="tab-desc">Everything you need to do — with suggested deadlines.</p>
+      <div id="master-items" class="checklist"></div>
+    </div>
+
+    <!-- HOSPITAL BAG -->
+    <div id="tab-hospital-bag" class="tab">
+      <h2>Hospital Bag</h2>
+      <p class="tab-desc">Pack this around week 36.</p>
+      <div id="hospital-bag-items" class="checklist"></div>
+    </div>
+
+    <!-- BABY MUST-HAVES -->
+    <div id="tab-baby-must-haves" class="tab">
+      <h2>Baby Must-Haves</h2>
+      <p class="tab-desc">What you actually need before the baby arrives.</p>
+      <div id="baby-must-haves-items" class="checklist"></div>
+    </div>
+
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
